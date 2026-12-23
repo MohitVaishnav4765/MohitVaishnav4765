@@ -44,6 +44,21 @@ I'm a Senior Full Stack Developer with 5+ years of experience building web appli
 
 ---
 
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=MohitVaishnav4765&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MohitVaishnav4765&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="60%" src="https://streak-stats.demolab.com/?user=MohitVaishnav4765&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
 ## 📫 Connect With Me
 
 - **Email:** [mohitvaishnav4765@gmail.com](mailto:mohitvaishnav4765@gmail.com)
